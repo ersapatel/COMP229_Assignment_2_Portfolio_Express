@@ -1,0 +1,26 @@
+{
+  "name": "comp229_assignment_2_portfolio_express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ersapatel/COMP229_Assignment_2_Portfolio_Express.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ersapatel/COMP229_Assignment_2_Portfolio_Express/issues"
+  },
+  "homepage": "https://github.com/ersapatel/COMP229_Assignment_2_Portfolio_Express#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
