@@ -12,8 +12,16 @@ import {
 
 const app = express();
 
-// CORS (open for now; tighten later once Netlify URL is known)
-app.use(cors());
+const allowlist = [
+  "http://localhost:5173",
+  "https://sp-portfolio-client.netlify.app",  
+];
+app.use(cors({
+  origin(origin, cb) {
+    if (!origin || allowlist.includes(origin)) return cb(null, true);
+    cb(new Error("Not allowed by CORS"));
+  }
+}));
 app.use(express.json());
 
 // --- Health check (for uptime monitors / sanity) ---
